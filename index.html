@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Trung Đức | Developer Portfolio</title>
+  <meta name="description" content="Trang giới thiệu cá nhân của Nguyễn Trung Đức - Lập trình viên đam mê công nghệ và phát triển game." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== PARTICLES ===== -->
+  <canvas id="particles"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>Đức<span class="logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active" data-section="hero">Trang chủ</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">Giới thiệu</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Kỹ năng</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Dự án</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Liên hệ</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-avatar-wrap">
+        <div class="avatar-ring">
+          <div class="avatar-ring-glow"></div>
+          <img src="avatar.png" alt="Nguyễn Trung Đức" class="avatar-img" />
+        </div>
+        <div class="avatar-status">
+          <span class="status-dot"></span>
+          Sẵn sàng làm việc
+        </div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Xin chào, tôi là</p>
+        <h1 class="hero-name">
+          <span class="name-line">Nguyễn</span>
+          <span class="name-line accent">Trung Đức</span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-prefix">&gt;</span>
+          <span id="typed" class="typed-text"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Đam mê lập trình, phát triển game và xây dựng những trải nghiệm web ấn tượng.
+          Luôn tìm tòi, sáng tạo và không ngừng học hỏi.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" id="ctaProjects">
+            <span class="btn-icon">🚀</span> Xem dự án
+          </a>
+          <a href="#contact" class="btn btn-outline" id="ctaContact">
+            <span class="btn-icon">✉️</span> Liên hệ
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Cuộn xuống</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">Giới thiệu</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="about-icon">👨‍💻</div>
+          <h3>Về tôi</h3>
+          <p>
+            Tôi là Nguyễn Trung Đức, một lập trình viên trẻ đầy nhiệt huyết.
+            Tôi yêu thích việc tạo ra những sản phẩm sáng tạo, từ game 2D cho đến
+            các trang web hiện đại với trải nghiệm người dùng tuyệt vời.
+          </p>
+        </div>
+        <div class="about-card glass-card reveal">
+          <div class="about-icon">🎯</div>
+          <h3>Mục tiêu</h3>
+          <p>
+            Không ngừng nâng cao kỹ năng lập trình, xây dựng portfolio ấn tượng
+            và phát triển sự nghiệp trong lĩnh vực công nghệ. Hướng tới trở thành
+            Full-stack Developer chuyên nghiệp.
+          </p>
+        </div>
+        <div class="about-card glass-card reveal">
+          <div class="about-icon">💡</div>
+          <h3>Sở thích</h3>
+          <p>
+            Phát triển game, thiết kế UI/UX, khám phá công nghệ mới,
+            chơi game và lập trình các dự án cá nhân thú vị vào cuối tuần.
+          </p>
+        </div>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-item">
+          <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Dự án</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Ngôn ngữ</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="100">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">Đam mê</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Kỹ năng</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card glass-card reveal" id="skillHTML">
+          <div class="skill-icon-wrap">
+            <svg class="skill-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"/>
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="90"/>
+            </svg>
+            <span class="skill-percent">90%</span>
+          </div>
+          <h3>HTML5</h3>
+          <p>Cấu trúc web ngữ nghĩa, form, canvas, accessibility</p>
+        </div>
+
+        <div class="skill-card glass-card reveal" id="skillCSS">
+          <div class="skill-icon-wrap">
+            <svg class="skill-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"/>
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="85"/>
+            </svg>
+            <span class="skill-percent">85%</span>
+          </div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations, responsive design</p>
+        </div>
+
+        <div class="skill-card glass-card reveal" id="skillJS">
+          <div class="skill-icon-wrap">
+            <svg class="skill-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"/>
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="80"/>
+            </svg>
+            <span class="skill-percent">80%</span>
+          </div>
+          <h3>JavaScript</h3>
+          <p>ES6+, DOM, Canvas API, game logic</p>
+        </div>
+
+        <div class="skill-card glass-card reveal" id="skillGit">
+          <div class="skill-icon-wrap">
+            <svg class="skill-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"/>
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="70"/>
+            </svg>
+            <span class="skill-percent">70%</span>
+          </div>
+          <h3>Git & GitHub</h3>
+          <p>Version control, collaboration, deployment</p>
+        </div>
+
+        <div class="skill-card glass-card reveal" id="skillGameDev">
+          <div class="skill-icon-wrap">
+            <svg class="skill-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"/>
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="85"/>
+            </svg>
+            <span class="skill-percent">85%</span>
+          </div>
+          <h3>Game Dev</h3>
+          <p>2D game design, physics, collision detection</p>
+        </div>
+
+        <div class="skill-card glass-card reveal" id="skillUIUX">
+          <div class="skill-icon-wrap">
+            <svg class="skill-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"/>
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="75"/>
+            </svg>
+            <span class="skill-percent">75%</span>
+          </div>
+          <h3>UI/UX</h3>
+          <p>Thiết kế giao diện, trải nghiệm người dùng</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">Dự án</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card reveal" id="projectShooter">
+          <div class="project-image">
+            <div class="project-overlay">
+              <span class="project-emoji-big">🔫</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-type">🎮 Game</span>
+              <div class="project-links">
+                <a href="https://github.com/trungduc8923-create" class="project-link-btn" title="GitHub" target="_blank">⟨/⟩</a>
+              </div>
+            </div>
+            <h3 class="project-title">2D Shooter Game</h3>
+            <p class="project-desc">
+              Game bắn súng 2D với hệ thống spawn kẻ địch, va chạm, điểm số
+              và hiệu ứng hạt. Gameplay nhanh, thử thách và gây nghiện!
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span><span>Canvas</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal" id="projectFighter">
+          <div class="project-image">
+            <div class="project-overlay">
+              <span class="project-emoji-big">⚔️</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-type">🎮 Game</span>
+              <div class="project-links">
+                <a href="https://github.com/trungduc8923-create" class="project-link-btn" title="GitHub" target="_blank">⟨/⟩</a>
+              </div>
+            </div>
+            <h3 class="project-title">2D Fighting Game</h3>
+            <p class="project-desc">
+              Game đối kháng 2D cho 2 người chơi trên cùng bàn phím.
+              Thanh máu, combo tấn công, nhảy và hiệu ứng đặc biệt.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span><span>JavaScript</span><span>CSS3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal" id="projectPortfolio">
+          <div class="project-image">
+            <div class="project-overlay">
+              <span class="project-emoji-big">🌐</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-type">🌍 Web</span>
+              <div class="project-links">
+                <a href="https://github.com/trungduc8923-create" class="project-link-btn" title="GitHub" target="_blank">⟨/⟩</a>
+              </div>
+            </div>
+            <h3 class="project-title">Portfolio Website</h3>
+            <p class="project-desc">
+              Trang web cá nhân hiện đại với hiệu ứng particles, glassmorphism,
+              typing animation và thiết kế responsive hoàn toàn.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04</span>
+        <h2 class="section-title">Liên hệ</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Hãy kết nối với tôi!</h3>
+          <p>Nếu bạn muốn hợp tác hoặc trao đổi, đừng ngần ngại liên hệ nhé.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">trungduc8923@gmail.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🐙</span>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/trungduc8923-create" class="contact-value contact-link" target="_blank">trungduc8923-create</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <span class="contact-label">Địa điểm</span>
+                <span class="contact-value">Việt Nam</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass-card reveal" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="formName" placeholder=" " required />
+            <label for="formName">Họ và tên</label>
+            <div class="form-line"></div>
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" placeholder=" " required />
+            <label for="formEmail">Email</label>
+            <div class="form-line"></div>
+          </div>
+          <div class="form-group">
+            <textarea id="formMessage" rows="4" placeholder=" " required></textarea>
+            <label for="formMessage">Tin nhắn</label>
+            <div class="form-line"></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="formSubmit">
+            <span class="btn-icon">📩</span> Gửi tin nhắn
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>Đức<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-text">
+          Thiết kế & phát triển bởi <strong>Nguyễn Trung Đức</strong> với ❤️
+        </p>
+        <p class="footer-copy">&copy; 2026. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
